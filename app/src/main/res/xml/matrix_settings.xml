@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <ListPreference
+        android:key="color"
+        android:title="Rain colour"
+        android:defaultValue="green"
+        android:entries="@array/color_names"
+        android:entryValues="@array/color_values"/>
+
+    <CheckBoxPreference
+        android:key="logcat_mode"
+        android:title="Logcat mode"
+        android:summary="live logcat instead of binary"
+        android:defaultValue="true"/>
+
+    <SeekBarPreference
+        android:key="speed"
+        android:title="Rain speed"
+        android:min="25"
+        android:max="200"
+        android:defaultValue="100"/>
+
+</PreferenceScreen>
